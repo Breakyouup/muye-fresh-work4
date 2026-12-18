@@ -14,7 +14,7 @@
 | --- | --- |
 | `index.html` | 完整商城页面；原生 HTML、CSS 链接与内嵌 JavaScript |
 | `style.css` | 教师提供的样式表，**原样保留、逐字节未修改**，由 HTML 直接导入 |
-| `images/product3.svg` | 第三种商品的原创矢量插画：晨光山野里的一盘散养鲜鸡蛋 |
+| `images/product3.svg` | 第三种商品的原创矢量插画：晨光山野里的一盘散养鲜鸡蛋；同时用作浏览器标签页图标 |
 | `preview-desktop.png`、`preview-mobile.png` | 桌面端与手机端成品截图（为展示优惠，截图时把浏览器时钟设到晚餐档 / 早安档） |
 
 打开方式：保持 `index.html`、`style.css` 与 `images` 文件夹的相对位置不变，双击 `index.html` 即可；无需安装依赖、无需联网、无需数据库。
